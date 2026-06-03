@@ -1,0 +1,60 @@
+### Register
+POST http://localhost:3000/api/users
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "email": "admin@gmail.com",
+  "name": "Admin",
+  "password": "password123",
+  "role": "admin"
+}
+
+### Login
+POST http://localhost:3000/api/users/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "password123"
+}
+
+### Cek stock awal
+GET http://localhost:3000/api/products
+Authorization: Bearer 55e86525-a168-48a3-8700-c0fde7ee911b
+
+### Buat order
+POST http://localhost:3000/api/orders
+Content-Type: application/json
+Authorization: Bearer 55e86525-a168-48a3-8700-c0fde7ee911b
+
+{
+  "items": [
+    {
+      "productId": 3,
+      "qty": 1
+    }
+  ],
+  "paymentMethod": "cash"
+}
+
+### Cek stock setelah order
+GET http://localhost:3000/api/products
+Authorization: Bearer c0e324ab-ba42-4051-bd78-39d5953bf4c3
+
+### Report
+GET http://localhost:3000/api/orders/report
+Authorization: Bearer c0e324ab-ba42-4051-bd78-39d5953bf4c3
+
+### Update role
+PATCH http://localhost:3000/api/users/admin
+Content-Type: application/json
+Authorization: Bearer 55e86525-a168-48a3-8700-c0fde7ee911b
+
+{
+  "role": "admin"
+}
+
+### Report
+GET http://localhost:3000/api/orders/report
+Authorization: Bearer 280687af-38fd-4dc3-99c9-ed0d3065a285
