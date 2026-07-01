@@ -74,7 +74,7 @@ Pastikan sudah terinstall di komputer kamu:
 
 1. Masuk ke folder frontend:
    ```bash
-   cd bakery-app
+   cd TokoRoti
    npm install
    ```
 
