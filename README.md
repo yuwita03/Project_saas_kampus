@@ -101,6 +101,3 @@ Setelah seeding berhasil, gunakan akun berikut untuk login:
 - Kalau port `3306`, `3000`, atau `5173` bentrok dengan service lain, sesuaikan konfigurasinya di `.env` (backend) atau `vite.config.js` (frontend).
 - Script seed (`prisma/seed.ts`) akan otomatis membuat akun demo di atas beserta beberapa produk roti contoh.
 
-## 📄 License
-
-UNLICENSED — project pribadi/portofolio.
