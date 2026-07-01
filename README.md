@@ -31,7 +31,7 @@ Pastikan sudah terinstall di komputer kamu:
 ```
 .
 ├── be/            # Backend (NestJS)
-└── bakery-app/    # Frontend (React + Vite)
+└── TokoRoti/    # Frontend (React + Vite)
 ```
 
 ## ⚙️ Setup Backend
