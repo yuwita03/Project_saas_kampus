@@ -43,7 +43,7 @@ export default function Kasir({ cart, setCart, incItem, deleteItem, totalHarga, 
   function cetakStruk() {
     const doc = new jsPDF();
     doc.setFontSize(16);
-    doc.text("TOKO WIBU", 105, 20, { align: "center" });
+    doc.text("TOKO", 105, 20, { align: "center" });
     doc.setFontSize(10);
     doc.text(`Tanggal: ${new Date().toLocaleDateString()}`, 20, 35);
     doc.text("=".repeat(50), 20, 40);

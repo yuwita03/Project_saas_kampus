@@ -1,0 +1,6 @@
+POST api/users/login
+
+{
+    "username":"superadmin",
+    "password":"adminPassword"
+}

@@ -78,13 +78,13 @@ export default function StaffManagement({ setRole }) {
       <div className="max-w-7xl mx-auto px-6 py-8">
         {/* HEADER */}
         <div className="flex items-center justify-between mb-8">
-          <h1 className="text-2xl font-bold">Staff Management</h1>
+          <h1 className="text-2xl font-bold">User Management</h1>
           <button
             onClick={() => setNewStaff({ ...defaultForm })}
             className="flex items-center gap-2 bg-[#242424] text-white px-5 py-2 rounded-xl font-bold hover:opacity-90 cursor-pointer"
           >
             <Plus size={18} />
-            Add Staff
+            Add User
           </button>
         </div>
 

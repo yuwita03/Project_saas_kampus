@@ -24,7 +24,7 @@ model Product {
   price       Int
   category    String
   stock       Int
-  image       String
+  image       String @db.LongText
   description String
   createdAt   DateTime @default(now())
 

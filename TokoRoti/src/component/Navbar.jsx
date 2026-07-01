@@ -63,7 +63,7 @@ export default function Navbar({
 
             <h1 className="text-2xl font-bold tracking-wide">
 
-              TOKO WIBU
+              TOKO ROTI
 
             </h1>
 

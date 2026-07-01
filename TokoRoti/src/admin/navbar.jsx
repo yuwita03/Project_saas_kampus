@@ -13,7 +13,7 @@ export default function Admin({ role, setRole }) {
     <nav className="w-full h-14 bg-[#1f1f1f] flex items-center justify-between px-6">
       {/* LEFT */}
       <div className="flex items-center gap-8">
-        <h1 className="text-white font-bold text-2xl">TOKO WIBU</h1>
+        <h1 className="text-white font-bold text-2xl">TOKO ROTI</h1>
 
         {/* NAVIGATION */}
         <div className="flex items-center gap-2">

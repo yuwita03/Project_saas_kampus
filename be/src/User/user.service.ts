@@ -121,17 +121,25 @@ export class UserService {
   return true;
 }
 
-
 async login(request: LoginUserRequest) {
+  console.log("LOGIN:", request);
+
   const user = await this.prismaService.user.findUnique({
     where: { username: request.username },
   });
+
+  console.log("USER DB:", user);
 
   if (!user) {
     throw new HttpException('Invalid username or password', 401);
   }
 
-  const valid = await bcrypt.compare(request.password, user.password);
+  const valid = await bcrypt.compare(
+    request.password,
+    user.password,
+  );
+
+  console.log("PASSWORD VALID:", valid);
 
   if (!valid) {
     throw new HttpException('Invalid username or password', 401);
@@ -153,7 +161,7 @@ async login(request: LoginUserRequest) {
   };
 }
 
-  async get(
+async get(
     user: User,
   ): Promise<UserResponse> {
 
